@@ -28,4 +28,13 @@ python main.py --synthetic --epochs 5 --scratch
 
 Path: ```./CallosumNet/```
 
-Published in [ACM SIGSPATIAL 2026]()
+Published in [ACM SIGSPATIAL 2026](https://doi.org/10.1145/3841645.3843433) ([arXiv:2608.29369](https://arxiv.org/abs/2608.29369))
+
+CallosumNet splits the ST-graph along a correlation-driven backbone into enhanced subgraphs (Enhanced Subgraph Construction) and restores global context with ganglion nodes and a Transformer-based meta-graph aggregator (Global Ganglion Bridging). See the [CallosumNet README](./CallosumNet/README.md) for setup, data and experiment commands. PeMS08 is included.
+
+```bash
+cd CallosumNet
+conda env create -f environment.yml && conda activate stunl
+python callosumnet.py --datasets PeMS08 --model_type STGCN --experiment_mode subgraph_aggregation \
+  --num_partitions 4 --hidden_features 128 --epochs 60 --agg_epochs 30 --unlearn_rate 0.10
+```
