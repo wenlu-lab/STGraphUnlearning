@@ -2,7 +2,7 @@
 
 Official implementation of **IsleNet** (*Island Network for Unlearning Spatiotemporal Graphs*), published at **SIAM SDM 2026**.
 
-> Qiming Guo, Wenbo Sun, Ye Wang, Wenlu Wang. *Spatial Entropy based Partitioning for Spatiotemporal Graph Unlearning.* Proceedings of the 2026 SIAM International Conference on Data Mining (SDM 2026). [arXiv:2608.29360](https://arxiv.org/abs/2608.29360)
+> Qiming Guo, Wenbo Sun, Ye Wang, Wenlu Wang. *Spatial Entropy based Partitioning for Spatiotemporal Graph Unlearning.* Proceedings of the 2026 SIAM International Conference on Data Mining (SDM26), pp. 371–379. [Paper](https://epubs.siam.org/doi/abs/10.1137/1.9781611979329.27) · [arXiv:2608.29360](https://arxiv.org/abs/2608.29360) · [PDF](https://arxiv.org/pdf/2608.29360)
 
 Privacy regulations such as the GDPR and the CCPA require removing a user's data from trained models. On a spatiotemporal graph this normally forces full retraining, because every node's information spreads through both spatial and temporal message passing. IsleNet makes unlearning both **exact** and **efficient**:
 
@@ -140,12 +140,13 @@ SpatialEntropyPartitioning/
 ## Citation
 
 ```bibtex
-@inproceedings{guo2026islenet,
-  title     = {Spatial Entropy based Partitioning for Spatiotemporal Graph Unlearning},
-  author    = {Guo, Qiming and Sun, Wenbo and Wang, Ye and Wang, Wenlu},
-  booktitle = {Proceedings of the 2026 SIAM International Conference on Data Mining (SDM)},
-  year      = {2026},
-  note      = {arXiv:2608.29360}
+@inproceedings{guo2026spatial,
+  title={Spatial Entropy based Partitioning for Spatiotemporal Graph Unlearning},
+  author={Guo, Qiming and Sun, Wenbo and Wang, Ye and Wang, Wenlu},
+  booktitle={Proceedings of the 2026 SIAM International Conference on Data Mining (SDM)},
+  pages={371--379},
+  year={2026},
+  organization={SIAM}
 }
 ```
 

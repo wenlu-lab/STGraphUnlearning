@@ -2,7 +2,7 @@
 
 Code for **"Unlearning on Spatio-Temporal Graphs through Subgraph Virtual Edge Reconstruction"**, ACM SIGSPATIAL 2026.
 
-> Qiming Guo, Wenbo Sun, Chen Pan, Ye Wang, Wenlu Wang. In *The 34th ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL '26)*, Riverside, CA, USA. [DOI: 10.1145/3841645.3843433](https://doi.org/10.1145/3841645.3843433) · [arXiv:2608.29369](https://arxiv.org/abs/2608.29369)
+> Qiming Guo, Wenbo Sun, Chen Pan, Ye Wang, Wenlu Wang. *The ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems 2026 (ACM SIGSPATIAL 2026)*. [arXiv:2608.29369](https://arxiv.org/abs/2608.29369) · [PDF](https://arxiv.org/pdf/2608.29369)
 
 CallosumNet is a divide-and-conquer framework for spatio-temporal graph unlearning, inspired by the corpus callosum that connects the two brain hemispheres:
 
@@ -130,14 +130,11 @@ Other backbones: `--model_type ST-GAT`, `ST-GATV2` or `ST-SAGE`.
 ## Citation
 
 ```bibtex
-@inproceedings{guo2026callosumnet,
-  title     = {Unlearning on Spatio-Temporal Graphs through Subgraph Virtual Edge Reconstruction},
-  author    = {Guo, Qiming and Sun, Wenbo and Pan, Chen and Wang, Ye and Wang, Wenlu},
-  booktitle = {Proceedings of the 34th ACM International Conference on Advances in Geographic Information Systems (SIGSPATIAL '26)},
-  year      = {2026},
-  address   = {Riverside, CA, USA},
-  publisher = {ACM},
-  doi       = {10.1145/3841645.3843433}
+@article{guo2026unlearning,
+  title={Unlearning on Spatio-Temporal Graphs through Subgraph Virtual Edge Reconstruction},
+  author={Guo, Qiming and Sun, Wenbo and Pan, Chen and Wang, Ye and Wang, Wenlu},
+  journal={arXiv preprint arXiv:2608.29369},
+  year={2026}
 }
 ```
 
