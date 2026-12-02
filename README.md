@@ -8,7 +8,7 @@ This repository contains two projects, one per paper:
 |---|---|---|---|
 | [`SpatialEntropyPartitioning/`](./SpatialEntropyPartitioning) | **IsleNet** | Spatial Entropy based Partitioning for Spatiotemporal Graph Unlearning | SIAM SDM 2026 · [paper](https://epubs.siam.org/doi/abs/10.1137/1.9781611979329.27) · [arXiv:2608.29360](https://arxiv.org/abs/2608.29360) |
 | [`CallosumNet/`](./CallosumNet) | **CallosumNet** | Unlearning on Spatio-Temporal Graphs through Subgraph Virtual Edge Reconstruction | ACM SIGSPATIAL 2026 · [arXiv:2608.29369](https://arxiv.org/abs/2608.29369) |
-| [`STEPS`](wenlu-lab/STEPS) | **STEPS** | **S**patio-**T**emporal graph complexity **E**valuation, determining the number of shards, establishing the **P**artition-Aggregation strategy, and defining the **S**ub-model scale | AAAI 2025 · [paper](https://ojs.aaai.org/index.php/AAAI/article/view/35259)|
+| [`STEPS`](https://github.com/wenlu-lab/STEPS) | **STEPS** | **S**patio-**T**emporal graph complexity **E**valuation, determining the number of shards, establishing the **P**artition-Aggregation strategy, and defining the **S**ub-model scale | AAAI 2025 · [paper](https://ojs.aaai.org/index.php/AAAI/article/view/35259)|
 ## IsleNet (SIAM SDM 2026)
 
 **Spatial Entropy based Partitioning for Spatiotemporal Graph Unlearning**
@@ -64,7 +64,7 @@ See the [CallosumNet README](./CallosumNet/README.md) for setup, data (PeMS08 is
 }
 ```
 
-## Related work: STEPS (AAAI 2025)
+## STEPS (AAAI 2025)
 
 **STEPS** (**S**patio-**T**emporal graph complexity **E**valuation, determining the number of shards, establishing the **P**artition-Aggregation strategy, and defining the **S**ub-model scale) is our earlier framework for spatio-temporal graph unlearning, published at [AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/35259). Code: [wenlu-lab/STEPS](https://github.com/wenlu-lab/STEPS).
 
